@@ -1,0 +1,18 @@
+{
+  "name": "ai-life-manager-complete",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "15.3.2",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "openai": "^4.104.0",
+    "@supabase/supabase-js": "^2.49.0",
+    "stripe": "^18.0.0",
+    "tesseract.js": "^6.0.1"
+  }
+}
